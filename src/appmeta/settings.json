@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "version": 2,
+  "fields": {
+    "sound": {
+      "type": "boolean",
+      "label": "Sound",
+      "description": "A small sound answers a press: coins into the bank, a find picked up, an upgrade bought. Burrow makes no sound by itself.",
+      "default": true
+    },
+    "start_over": {
+      "type": "boolean",
+      "label": "Start over",
+      "description": "Switch this on and start Burrow again: the tunnel, the bank and everything bought are gone, and a new burrow begins. It happens once. Switch it off afterwards.",
+      "default": false
+    }
+  }
+}

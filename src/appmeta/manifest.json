@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "io.github.gtobi.burrow",
+  "name": "Burrow",
+  "version": "0.1.0",
+  "api_version": "27.14.0",
+  "description": "A mole digs a tunnel while you work, and keeps digging while you are away.",
+  "author": "Tobias Gehrig",
+  "heap_size_kib": 128
+}
